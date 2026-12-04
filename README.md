@@ -1,3 +1,3 @@
-# CashStat-releases
-Cash$tat CashStat
-https://cashstat.tywit26.workers.dev/
+# CashStatify-releases
+Cash$tatify CashStatify
+https://cashstatify.tywit26.workers.dev/
